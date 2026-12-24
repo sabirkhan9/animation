@@ -1,0 +1,13 @@
+FREE STOCK PHOTOS USED (free for commercial use, credit not required)
+License: https://unsplash.com/license  |  https://www.pexels.com/license/
+
+Model        https://unsplash.com/photos/AoL-mVxprmk
+Peaches      https://unsplash.com/photos/bNuil3PcTSM
+Vitamin C    https://unsplash.com/photos/bogrLtEaJ2Q
+Hydration    https://unsplash.com/photos/onS_ZLWW99g
+Vitamin E    https://unsplash.com/photos/1mcLFXCKLz0
+Serum        https://unsplash.com/photos/WdJ4WnLxyDs
+Hand         https://www.pexels.com/photo/6801189/
+
+The photos load from the Unsplash / Pexels CDN. If one is not reachable,
+the matching file in /assets is shown instead.

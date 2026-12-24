@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Skin Nectar – Product Hero</title>
+
+  <!-- Fonts (CDN) -->
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/abril-fatface@5/index.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/poppins@5/latin-400.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/poppins@5/latin-500.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/poppins@5/latin-600.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/merriweather@5/latin-400.css">
+
+  <!-- Free stock photos -->
+  <link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+  <link rel="preconnect" href="https://images.pexels.com" crossorigin>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ========== PRODUCT HERO SECTION : START ==========
+     data-mode="auto"   -> plays by itself in a loop (same as the video)
+     data-mode="scroll" -> section pins and the animation follows the scroll -->
+<section class="ph" id="productHero" data-mode="auto" aria-label="Skin Nectar product showcase">
+
+  <div class="ph-shadow" aria-hidden="true"><img src="assets/shadow-leaves.webp" alt=""></div>
+
+  <div class="ph-stage">
+
+    <!-- Header -->
+    <header class="ph-header">
+      <a class="ph-logo" href="#" aria-label="Home">LOGO</a>
+      <nav class="ph-nav" aria-label="Main">
+        <a href="#">Best Sellers</a>
+        <a href="#" class="is-active" aria-current="page">Skin Care</a>
+        <a href="#">Hair Care</a>
+        <a href="#">Media</a>
+        <a href="#">About</a>
+      </nav>
+      <div class="ph-tools">
+        <a href="#" aria-label="Wishlist"><svg viewBox="0 0 24 24"><path d="M12 20.500S3 15 3 8.800A4.800 4.800 0 0 1 12 6.500a4.800 4.800 0 0 1 9 2.300C21 15 12 20.500 12 20.500Z"/></svg></a>
+        <a href="#" aria-label="Cart"><svg viewBox="0 0 24 24"><path d="M2 3h3l2.600 12.500h11L21 7H6"/><circle cx="9" cy="20" r="1.500"/><circle cx="17" cy="20" r="1.500"/></svg></a>
+        <a href="#">Profile</a>
+      </div>
+    </header>
+
+    <!-- Scene 1 : gold leaves + title -->
+    <div class="ph-jar ph-leaves" aria-hidden="true">
+      <img class="ph-leaf ph-leaf-l" src="assets/leaf-left.svg" alt="">
+      <img class="ph-leaf ph-leaf-r" src="assets/leaf-right.svg" alt="">
+    </div>
+    <h1 class="ph-title">Skin Nectar</h1>
+
+    <!-- Scene 2 : circle + hand -->
+    <div class="ph-circle" aria-hidden="true"></div>
+    <div class="ph-hand"><img src="assets/hand.webp" alt=""
+      data-cutout="https://images.pexels.com/photos/6801189/pexels-photo-6801189.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600"
+      data-crop="0.33,0.54,0.67,0.36" data-edge="5,13" data-shadow="0.88" data-extend="0.18,4"></div>
+
+    <!-- Scene 4 : image cards -->
+    <div class="ph-panel" aria-hidden="true"></div>
+    <div class="ph-model"><img src="https://images.unsplash.com/photo-1524502397800-2eeaad7c3fe5?w=960&amp;q=80&amp;auto=format" data-fallback="assets/model.svg" alt="Woman with long brown hair and glowing skin"></div>
+
+    <!-- Jar A (scene 1 + 4) -->
+    <div class="ph-jar ph-jar-a">
+      <span class="ph-jar-shadow"></span>
+      <div class="ph-jar-body">
+        <img src="assets/jar-body.webp" alt="Open jar of peach moisturizer cream">
+        <p class="ph-label"><b>Skin Nectar</b><strong>Peach Super Soft</strong><span>24 Hour Moisturizer Cream</span></p>
+      </div>
+      <img class="ph-jar-lid" src="assets/jar-lid.webp" alt="">
+    </div>
+
+    <!-- Jar B (scene 2 + 3) -->
+    <div class="ph-jar ph-jar-b" aria-hidden="true">
+      <img class="ph-leaf ph-leaf-l" src="assets/leaf-left.svg" alt="">
+      <img class="ph-leaf ph-leaf-r" src="assets/leaf-right.svg" alt="">
+      <span class="ph-jar-shadow"></span>
+      <div class="ph-jar-body">
+        <img src="assets/jar-body.webp" alt="">
+        <p class="ph-label"><b>Skin Nectar</b><strong>Peach Super Soft</strong><span>24 Hour Moisturizer Cream</span></p>
+      </div>
+      <img class="ph-jar-lid" src="assets/jar-lid.webp" alt="">
+    </div>
+
+    <div class="ph-peach ph-peach-1"><img class="ph-peach-leaves" src="assets/leaves.webp" alt=""><img class="ph-peach-img" src="assets/peach.webp" alt=""
+      data-cutout="https://images.unsplash.com/photo-1642372849486-f88b963cb734?w=1100&amp;q=80&amp;fm=jpg"
+      data-crop="0.05,0.16,0.9,0.76" data-edge="10,26" data-shadow="0.5"></div>
+    <div class="ph-peach ph-peach-2"><img class="ph-peach-leaves" src="assets/leaves.webp" alt=""><img class="ph-peach-img" src="assets/peach.webp" alt=""
+      data-cutout="https://images.unsplash.com/photo-1642372849486-f88b963cb734?w=1100&amp;q=80&amp;fm=jpg"
+      data-crop="0.05,0.16,0.9,0.76" data-edge="10,26" data-shadow="0.5"></div>
+
+    <!-- Scene 2 : features -->
+    <div class="ph-feat ph-feat-1"><img src="assets/icon-cruelty.svg" alt=""><div><h3>Cruelty Free</h3><p>We never test on animals, so<br>your care stays kind to all.</p></div></div>
+    <div class="ph-feat ph-feat-2"><div><h3>No Toxic Chemicals</h3><p>Made without harsh additives<br>to keep skin feeling safe.</p></div><img src="assets/icon-toxic.svg" alt=""></div>
+    <div class="ph-feat ph-feat-3"><img src="assets/icon-alcohol.svg" alt=""><div><h3>Alcohol Free</h3><p>A mild, no-alcohol blend that<br>won't leave skin dry or itchy.</p></div></div>
+    <div class="ph-feat ph-feat-4"><div><h3>Clinically Tested Products</h3><p>Checked in the lab for safety,<br>quality and visible results.</p></div><img src="assets/icon-clinical.svg" alt=""></div>
+
+    <!-- Scene 3 : ingredients -->
+    <div class="ph-orbit">
+      <div class="ph-ing ph-ing-1"><i><img src="https://images.unsplash.com/photo-1609424572698-04d9d2e04954?w=600&amp;q=75&amp;auto=format" data-fallback="assets/ing-vitamin-c.svg" alt=""></i><h3>Vitamin C</h3><p>Brightens dull skin, fades spots and boosts daily glow.</p></div>
+      <div class="ph-ing ph-ing-2"><i><img src="https://images.unsplash.com/photo-1676839575039-44f05bf625e2?w=500&amp;q=75&amp;auto=format" data-fallback="assets/ing-hydration.svg" alt=""></i><h3>Skin Hydration Complex</h3><p>Locks moisture in and keeps your face soft all day long.</p></div>
+      <div class="ph-ing ph-ing-3"><i><img src="https://images.unsplash.com/photo-1743187248656-b53c203d808e?w=600&amp;q=75&amp;auto=format" data-fallback="assets/ing-vitamin-e.svg" alt=""></i><h3>Vitamin E</h3><p>An antioxidant that guards skin and helps it stay supple.</p></div>
+      <div class="ph-ing ph-ing-4"><i><img src="https://images.unsplash.com/photo-1576426863848-c21f53c60b19?w=800&amp;q=75&amp;auto=format" data-fallback="assets/ing-serum.svg" alt=""></i><h3>Natural Serum Oils</h3><p>Light plant oils for a smooth, dewy finish.</p></div>
+      <div class="ph-ing ph-ing-5"><i><img src="https://images.unsplash.com/photo-1642372849486-f88b963cb734?w=600&amp;q=75&amp;auto=format" data-fallback="assets/peach.webp" alt=""></i><h3>Peach Extract</h3><p>Real peach goodness that feeds skin and keeps it fresh.</p></div>
+    </div>
+
+    <!-- Scene 4 : how to use -->
+    <div class="ph-how">
+      <h2>How to Use</h2>
+      <ul>
+        <li>Scoop a little cream onto clean fingertips.</li>
+        <li>Smooth over face and body in small circles.</li>
+        <li>Keep massaging until it has fully sunk in.</li>
+        <li>Best right after a bath, while skin is damp.</li>
+        <li>Use again at night to wake up to soft skin.</li>
+      </ul>
+      <button type="button" class="ph-cart">Add To Cart</button>
+    </div>
+
+  </div>
+</section>
+<!-- ========== PRODUCT HERO SECTION : END ========== -->
+
+<!-- GSAP (CDN) -->
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/ScrollTrigger.min.js"></script>
+<script src="photos.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
